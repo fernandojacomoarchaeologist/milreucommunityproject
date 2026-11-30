@@ -231,3 +231,7 @@ Análises: `analise/A4_BIBLIOGRAFIA_INFANCIA_PATRIMONIO_E_JOGOS.md`, `analise/A5
   - os resíduos ficam pedidos à FAGAR, mas primeiro pergunta-se ao museu se o Município trata disso directamente.
   · responsável
 - 2026-11-21 · DECISÃO · Prazo de resposta aos pedidos de orçamento: **26-11-2026**, e não 01-12. Actualizado nos 12 pedidos por empresa (MD e DOCX), nos 18 pedidos por tipo e no guia de envio. · responsável
+- 2026-11-21 · DECISÃO · Pedidos de orçamento: a AD-04 (fichas de registo e desenho de perfil) sai do pedido. Saem também OV-04, TA-03, TA-05, E4-04, E2-01, E1-14 e TA-12, supridos pelo investigador. · responsável
+- 2026-11-24 · LACUNA · Envelopes e etiquetas para achados (E1-38) e notas adesivas (AD-10) por encontrar. · esta sessão
+- 2026-11-25 · DECISÃO · Os sacos dos achados e as bolsas das tesselas passam a ser comprados já feitos. Saem OV-11, a lona de algodão E1-10, E1-12 e OV-13 (confecção). · responsável
+- 2026-11-28 · DECISÃO · Orçamentos recebidos e integrados na candidatura PAME (Item 19). O valor do profissional de acessibilidade chega a 3-12-2026. Contactos, respostas e valores ficam em registo privado. · responsável

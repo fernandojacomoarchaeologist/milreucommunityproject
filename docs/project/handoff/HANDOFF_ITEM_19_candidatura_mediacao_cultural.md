@@ -121,3 +121,11 @@
   - critérios B e F actualizados; a equipa de Milreu deixa de definir a caça ao tesouro;
   - despesas 4, 5, 7, 9, 10, 12 e 16 sem moedas, sem cartas da caça e sem o jogo da villa.
   Nos 18 pedidos de orçamento privados saíram as linhas E5 e E7 e as menções às moedas, com uma nota no índice. Os guias e o CE001 estão a ser revistos por um agente. · responsável + esta sessão
+- 2026-11-28 · ALTERADO · **Candidatura PAME v0.4 com os orçamentos recebidos.** Parte do DOCX v0.3 revisto pelo Museu, sem o regenerar. Inclui memória de cálculo e anexos num único PDF. Documentos, valores, fornecedores e registo completo ficam em `_private/`. · responsável + esta sessão
+- 2026-11-28 · DECISÃO · O documento é final, sem realces nem marcadores. Só o profissional de acessibilidade fica por preencher, com valor a 3-12-2026. · responsável
+- 2026-11-28 · DECISÃO · O texto «Adequação à missão», redigido pelo Museu, mantém a grafia AO90 do original. Os rótulos do formulário oficial também não mudam. · responsável
+- 2026-11-28 · PENDENTE · Verificar se o campo «Currículo de fornecedor» se aplica ao profissional de acessibilidade. · esta sessão
+- 2026-11-30 · DECISÃO · No pedido só entram artigos com orçamento de fornecedor, na opção mais adequada ao projecto. As bolsas, o transporte e os quebra-cabeças ficam fora do pedido. Substitui o uso de estimativas na v0.4. · responsável
+- 2026-11-30 · ALTERADO · Candidatura v0.5: despesas renumeradas de 1 a 12, acessibilidade como Despesa 13, descrições alinhadas com os orçamentos e um registo por fornecedor. Cada linha é arredondada ao cêntimo e os totais somam as linhas. A v0.4 mantém-se como versão anterior. · esta sessão
+- 2026-11-30 · VERIFICADO · Revisão independente: os textos que o Museu propôs com realce estão na v0.5 tal como foram escritos e já sem realce. · agente revisor + esta sessão
+- 2026-11-30 · DECISÃO · Os quebra-cabeças ficam como recurso opcional na Descrição e no objectivo 1 e saem do cronograma, no DOCX e nos anexos. · responsável

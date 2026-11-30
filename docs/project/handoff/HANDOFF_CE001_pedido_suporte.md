@@ -135,3 +135,7 @@ a. Pedidos de orçamento por empresa, em nome do museu · b. Soma dos custos, ab
   - Worten: formulário Worten Business, com NIF do Município; em alternativa, a loja ou a PcComponentes.
   Decisões registadas: 1 orçamento por despesa; sinalética com 7 conjuntos; perguntar ao museu sobre os resíduos. · responsável + esta sessão
 - 2026-11-21 · NOVO · Guias em **PDF** com o design system: Operacional com 81 páginas, Técnico com 76. Cada um tem capa com logótipo, índice com ligações, rodapé com o título e o número de página, e figuras com legenda. Gerador `guias/source/build_guias_pdf.py` (Markdown → HTML com os tokens v0.2 → Chrome headless), porque o Pages não exporta por automação. Os PDF ficam em `guias/_private/`. Prazo dos orçamentos alterado para 26-11-2026. · responsável + esta sessão
+- 2026-11-21 · ALTERADO · Pedidos de orçamento (privados) revistos: artigos explicados em linguagem simples e especificações de impressão completas. · responsável + agente
+- 2026-11-21 · DECISÃO · Pedidos de orçamento: a AD-04 (fichas de registo e desenho de perfil) sai do pedido. Saem também OV-04, TA-03, TA-05, E4-04, E2-01, E1-14 e TA-12, supridos pelo investigador. · responsável
+- 2026-11-25 · DECISÃO · Os sacos dos achados e as bolsas das tesselas passam a ser comprados já feitos. Saem OV-11, a lona de algodão E1-10, E1-12 e OV-13 (confecção). · responsável
+- 2026-11-28 · DECISÃO · Orçamentos recebidos e integrados na candidatura PAME; ver o handoff do Item 19. Contactos, respostas e valores ficam em registo privado. · responsável
