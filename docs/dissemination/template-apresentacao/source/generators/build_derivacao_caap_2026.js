@@ -7,7 +7,7 @@
 // Fonte do conteúdo: texto da comunicação do responsável («Desafios da integração comunitária…»,
 // Arqueologia em Portugal / 2026 – Estado da Questão, pp. 1883–1894). Bibliografia verificada
 // reaproveitada da derivação ENEP (build_derivacao_arqueologo_memoria.js).
-// 8 slides cronometrados (15 min) + bibliografia e fecho (não narrados).
+// 9 slides cronometrados (15 min) + bibliografia e fecho (não narrados). v0.5: slide 9 «Desafios».
 //
 // Uso (depois de prepare_images.py e prepare_images_derivacao_caap.py):
 //   NODE_PATH=<node_modules: pptxgenjs, react, react-dom, react-icons, sharp, qrcode, jsqr> \
@@ -19,7 +19,7 @@ const pptxgen = require("pptxgenjs");
 const QRCode = require("qrcode");
 const jsQR = require("jsqr");
 const sharp = require("sharp");
-const { PiArrowsClockwise, PiHandshake, PiUsersThree } = require("react-icons/pi");
+const { PiArrowsClockwise, PiHandshake, PiUsersThree, PiUser, PiBank } = require("react-icons/pi");
 const { T, THEME, LABEL, W, M, CW, iconPng, defineLayouts } = require("./build_template.js");
 
 const ROOT = path.resolve(__dirname, "../../../../..");
@@ -153,9 +153,23 @@ Sustentação. O projecto e o doutoramento não tinham subsídio previsto à par
 
 ACTUALIZAÇÃO face ao artigo das actas (fechado sem financiamento aprovado): o apoio da CCDR Algarve ao «Projecto Comunitário de Milreu / Museus sem Fronteiras», com a AAMLF como entidade beneficiária, foi aprovado por deliberação de 6-07-2026 (Programa de Apoio a Iniciativas Culturais Regionais de Caráter Não Profissional 2026). ${PRIVATE_VALUES}
 
-Conclusão: apoio institucional ou financeiro não resolve, por si, a participação; e financiamento sem enraizamento territorial também não a garante (Moshenska, 2017, pp. 5–6). A integração comunitária não surge por se abrirem actividades: constrói-se devagar, com ajustes, com recursos que podem não chegar a tempo, com um calendário flexível e negociação permanente. Para ganhar autonomia, certas decisões terão de começar a ser tomadas pela comunidade, em diferentes camadas.
+Conclusão: apoio institucional ou financeiro não resolve, por si, a participação; e financiamento sem enraizamento territorial também não a garante (Moshenska, 2017, pp. 5–6). A integração comunitária não surge por se abrirem actividades: constrói-se devagar, com ajustes, com recursos que podem não chegar a tempo, com um calendário flexível e negociação permanente. (A autonomia da comunidade fica para o slide seguinte.)
 
 Imagem: MM202623 (trabalhadores das ruínas, ca. anos 1970-1980); crédito no slide.`,
+
+  s8: `≈ 1 MIN 15 S · DESAFIOS — DEPENDÊNCIA DO INVESTIGADOR E PAPEL INSTITUCIONAL
+
+O que o caso mostra não é um modelo de sucesso, mas um conjunto de desafios reais. O texto aponta quatro limites: transformar interesse em envolvimento contínuo; a dependência de mediação institucional; a fragilidade dos mecanismos de co-decisão; e a necessidade de converter a memória social em construção colectiva do conhecimento.
+
+Dependência do investigador. A estrutura continua nas mãos do investigador: a iniciativa, o método, o inventário e a gestão. O projecto depende dos seus recursos e de apoios logísticos, materiais ou institucionais não financeiros. A ausência de bolsa ou subsídio afecta o ritmo de execução, a dimensão da exposição e a capacidade de manter actividades regulares.
+
+Papel institucional. Um investigador sozinho, por mais disponível que esteja, talvez não consiga assegurar todo o suporte financeiro e operacional. A equipa de Milreu, a Junta de Freguesia de Estoi e os Amigos do Museu do Lyceu de Faro facilitaram contactos, legitimaram o projecto e permitiram avançar em etapas que dificilmente seriam executadas só pelo investigador. Mas são recursos limitados, que dependem de boa vontade e de condições diversas. Moshenska (2017, pp. 5–6): muitos projectos de arqueologia com o público funcionam com financiamento limitado, prazo curto e responsabilidade concentrada.
+
+Caminho. Para o projecto ganhar autonomia, certas decisões terão de começar a ser tomadas pela comunidade, em diferentes camadas. As conclusões são provisórias: ainda não há integração comunitária consolidada, mas também não está ausente.
+
+Actualização face ao artigo das actas: o apoio da CCDR Algarve (via AAMLF, Julho de 2026) é parcial e não altera a conclusão: o financiamento não produz, por si, participação.
+
+Fonte: texto da comunicação (Introdução; Discussão; Considerações finais).`,
 
   bib: `BIBLIOGRAFIA (consulta, não narrada). Entradas em formato RPA autor–data, reaproveitadas da derivação ENEP (verificadas: DOI de Moser et al. e Tully na Crossref; capítulos de Moshenska e Thomas com DOI JSTOR; Teichner 2001, volume de 2001 editado em 2003). IPMA (2026a) e Jácomo (2026) seguem o texto da comunicação; completar editora/local da publicação «Arqueologia em Portugal / 2026 – Estado da Questão» quando confirmados. Referências só citadas nas notas (Bonacchi 2014; Matsuda 2004; Schadla-Hall 1999; Tully 2007; Ripanti 2022; Wielewski 2022; Trigger 2011; Hodder 2002) constam da bibliografia do texto publicado.`,
 
@@ -413,6 +427,32 @@ async function main() {
   cap(s, mmCap("MM202623", "c7_MM202623.jpg"), 7.13, 6.4, 5.6, 0.3);
   refs(s, "Thomas, 2017; Brodie et al., 2011; Moshenska, 2017.", { w: 6.0 });
   s.addNotes(NOTES.s7);
+
+  // ======== 9 · Desafios ========
+  s = pres.addSlide({ masterName: "MIL_TITULO", sectionTitle: "Comunicação" });
+  s.addText("DESAFIOS · DEPENDÊNCIA E PAPEL INSTITUCIONAL", { placeholder: "eyebrow" });
+  s.addText("Um projecto que ainda depende do investigador", { placeholder: "title" });
+  {
+    const cards = [
+      [PiUser, "DEPENDÊNCIA DO INVESTIGADOR", "Iniciativa, método, inventário e gestão ainda nas suas mãos. Sem bolsa: recursos próprios e apoios não financeiros; o apoio da CCDR é parcial."],
+      [PiBank, "PAPEL INSTITUCIONAL", "Equipa de Milreu, Junta de Freguesia de Estoi e Amigos do Museu do Lyceu de Faro legitimam e abrem portas, com recursos limitados."],
+      [PiUsersThree, "AUTONOMIA DA COMUNIDADE", "Passar decisões para a comunidade, em diferentes camadas: da tarefa à co-decisão."],
+    ];
+    const cw = (CW - 0.5) / 3, y = 1.75, h = 3.0;
+    for (let i = 0; i < 3; i++) {
+      const [Ic, t, d] = cards[i];
+      const x = M + i * (cw + 0.25);
+      s.addShape("rect", { x, y, w: cw, h, fill: { color: T.paper100 }, line: { color: T.paper100 }, objectName: "desafio-" + (i + 1) });
+      s.addShape("ellipse", { x: x + 0.3, y: y + 0.3, w: 0.7, h: 0.7, fill: { color: C.accent1 }, line: { color: T.red500 } });
+      s.addImage({ data: await iconPng(Ic, T.paper0), x: x + 0.44, y: y + 0.44, w: 0.42, h: 0.42, altText: "Ícone " + t.toLowerCase() });
+      label(s, t, x + 1.15, y + 0.52, cw - 1.4, T.red700, 10.5);
+      s.addText(d, { x: x + 0.3, y: y + 1.2, w: cw - 0.6, h: h - 1.4, margin: 0, fontFace: HF, fontSize: 17, color: T.ink950, valign: "top", isTextBox: true });
+    }
+    s.addText("Financiamento limitado · prazo curto · responsabilidade concentrada", { x: M, y: 5.0, w: CW, h: 0.4, margin: 0, fontFace: LABEL, fontSize: 13, bold: true, color: T.ink700, isTextBox: true });
+    s.addText("Ainda não há integração comunitária consolidada, mas também não está ausente.", { x: M, y: 5.42, w: CW, h: 0.9, margin: 0, fontFace: HF, italic: true, fontSize: 22, color: T.red700, valign: "top", isTextBox: true });
+  }
+  refs(s, "Moshenska, 2017; Thomas, 2017; Brodie et al., 2011.");
+  s.addNotes(NOTES.s8);
 
   // ======== Bibliografia (não narrada) ========
   pres.addSection({ title: "Encerramento" });
