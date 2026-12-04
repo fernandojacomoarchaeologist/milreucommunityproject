@@ -4,7 +4,7 @@
 
 ## 1.1 O que se pede
 
-Pede-se ao Município de Faro, através do Museu Municipal de Faro, apoio para produzir os materiais do Circuito Educativo – Ruínas Romanas de Milreu, a segunda iniciativa do Projecto Comunitário de Milreu. O Circuito é um conjunto de sete actividades educativas sobre a villa romana de Milreu (escavação simulada, mosaicos, estratigrafia, montagem da villa, jogo digital de mosaicos, caderno de actividades e quiz), a que se juntam cinco componentes: mediação cultural com um livro feito a partir de desenhos de crianças, passaporte cultural, quebra-cabeças, uma componente para adolescentes e uma componente de acessibilidade.
+Pede-se ao Município de Faro, através do Museu Municipal de Faro, apoio para produzir os materiais do Circuito Educativo – Ruínas Romanas de Milreu, a segunda iniciativa do Projecto Comunitário de Milreu. O Circuito é um conjunto de sete actividades educativas sobre a villa romana de Milreu (escavação simulada, mosaicos, estratigrafia, montagem da villa, jogo digital de mosaicos, caderno de actividades e quiz), a que se juntam cinco componentes: mediação cultural com um livro feito a partir de desenhos de crianças, passaporte cultural, quebra-cabeças (opcionais), uma componente para adolescentes e uma componente de acessibilidade.
 
 O pedido cobre os materiais, serviços e consumíveis que o Anexo D marca como «Pedido». O apoio pode tomar uma de três formas, a combinar com o museu: pagamento directo ao fornecedor, entrega do produto ou do serviço, ou reembolso de despesa feita pelo investigador. As três não têm o mesmo efeito no calendário (ver 1.4).
 

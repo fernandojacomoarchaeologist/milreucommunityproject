@@ -31,7 +31,7 @@ O Circuito leva a quem participa alguns procedimentos da arqueologia e alguns co
 | 8 | Caderno de actividades | Brochura de exercícios para crianças dos 6 aos 10 anos |
 | 9 | Quiz | Perguntas sobre Milreu em vários níveis |
 
-Os números 5 e 7 ficaram sem actividade porque, em 21 de novembro de 2026, o investigador reduziu o escopo do Circuito: eram actividades demais para uma só pessoa preparar e conduzir. Saíram do escopo actual o Laboratório de Numismática (5), a caça ao tesouro nas ruínas (7) e o jogo de construção da villa da oficina digital. A estas actividades juntam-se cinco componentes acrescentadas em 21 de novembro de 2026: A, mediação cultural e livro com desenhos de crianças; B, passaporte cultural; C, quebra-cabeças; D, componente para adolescentes; E, acessibilidade. O capítulo 7 descreve cada uma.
+Os números 5 e 7 ficaram sem actividade porque, em 21 de novembro de 2026, o investigador reduziu o escopo do Circuito: eram actividades demais para uma só pessoa preparar e conduzir. Saíram do escopo actual o Laboratório de Numismática (5), a caça ao tesouro nas ruínas (7) e o jogo de construção da villa da oficina digital. A estas actividades juntam-se cinco componentes acrescentadas em 21 de novembro de 2026: A, mediação cultural e livro com desenhos de crianças; B, passaporte cultural; C, quebra-cabeças (opcionais); D, componente para adolescentes; E, acessibilidade. O capítulo 7 descreve cada uma.
 
 ## 2.4 Para quem
 

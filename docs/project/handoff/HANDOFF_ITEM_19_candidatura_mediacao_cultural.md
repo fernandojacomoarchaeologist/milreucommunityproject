@@ -129,3 +129,24 @@
 - 2026-11-30 · ALTERADO · Candidatura v0.5: despesas renumeradas de 1 a 12, acessibilidade como Despesa 13, descrições alinhadas com os orçamentos e um registo por fornecedor. Cada linha é arredondada ao cêntimo e os totais somam as linhas. A v0.4 mantém-se como versão anterior. · esta sessão
 - 2026-11-30 · VERIFICADO · Revisão independente: os textos que o Museu propôs com realce estão na v0.5 tal como foram escritos e já sem realce. · agente revisor + esta sessão
 - 2026-11-30 · DECISÃO · Os quebra-cabeças ficam como recurso opcional na Descrição e no objectivo 1 e saem do cronograma, no DOCX e nos anexos. · responsável
+- 2026-12-01 · DECISÃO · A acessibilidade fica «não orçado» nesta versão, sem campos por preencher. A data prevista para o orçamento é indicada só no e-mail ao Museu. Substitui a decisão de 28-11 sobre este campo. · responsável
+- 2026-12-01 · ALTERADO · Candidatura v0.6 e anexo técnico v0.6. O anexo técnico tinha ficado na v0.3: os quebra-cabeças passam a opcionais, os dados do livro seguem o orçamento e uma remissão foi corrigida. Na candidatura, as despesas 1, 3 e 6 foram ajustadas ao que está orçado. · esta sessão
+- 2026-12-01 · NOVO · Mapa de itens, custos e orçamentos, em ficheiro próprio e no ficheiro único de anexos. Pacote e rascunho de e-mail para o Museu em `_private/PACOTE_MUSEU_FARO_2026-12-01/`. O e-mail não foi enviado. · responsável + esta sessão
+- 2026-12-01 · VERIFICADO · Os trechos propostos pelo Museu mantêm-se iguais, com e sem realce. Não há realces nem vermelho na candidatura, e os 35 contadores de caracteres estão certos. · esta sessão
+- 2026-12-01 · PENDENTE · Confirmar com o Museu se o «Currículo de fornecedor» é exigido para todos os fornecedores. Alarga o pendente de 28-11. · esta sessão
+- 2026-12-03 · DECISÃO · Documentos fechados na versão final (v1.0), sem o orçamento de acessibilidade, que não chegou; a acessibilidade continua «não orçado». Por indicação do Museu, as bolsas de algodão e o transporte ficam fora do pedido, a assegurar pelo Museu ou por mecenas. Submissão até 7-12, porque 8-12 é feriado. · responsável + Museu
+- 2026-12-03 · NOVO · Candidatura, anexos, mapa, memória e anexo técnico v1.0, e pacote final com rascunho de resposta ao Museu em `_private/PACOTE_FINAL_MUSEU_FARO_2026-12-03/`. Os trechos do Museu mantêm-se iguais, sem realces nem vermelho, e os contadores estão certos. A resposta não foi enviada. · esta sessão
+- 2026-12-03 · PENDENTE · Ficam com o Município a declaração de compromisso assinada e o comprovativo do regime de IVA. Falta saber se o formulário exige o currículo de cada fornecedor. · esta sessão
+- 2026-12-04 · DECISÃO · Não há currículos de fornecedores. O anexo técnico será lido pela comissão de avaliação, por isso fica sem notas internas. · responsável
+- 2026-12-04 · VERIFICADO · Revisão independente do pacote final: sem placeholders nem notas internas; totais, índice e ZIP certos. Acabamentos aplicados na v1.0:
+  - anexo técnico reescrito na secção de fontes, sem caminhos de ficheiros nem decisões internas;
+  - valores dos parceiros sem ponto final, para colar nos campos;
+  - descrições das despesas 5 e 8 e notas dos itens na memória e no mapa;
+  - códigos dos orçamentos (Orç. 1 a 3);
+  - datas de criação dos ficheiros a 3-12-2026.
+  Os trechos do Museu mantêm-se iguais. A resposta ao Museu continua por enviar. · agente revisor + esta sessão
+- 2026-12-04 · VERIFICADO · Dados de parceiros confirmados em fontes oficiais:
+  - Freguesia de Estoi: NIPC 519 053 940, da freguesia reposta em 2025, segundo o Portal BASE (contratos de 2026) e a lista eSPap. Substitui 509 009 840, que era da junta anterior a 2013.
+  - Ruínas de Milreu: código postal 8005-411 Estoi, segundo a bilheteira oficial do Património Cultural, I.P., que confirma também o e-mail. Substitui 8000-443.
+  Candidatura, anexo técnico e pacote final actualizados. · esta sessão
+- 2026-12-04 · DECISÃO · Sem fornecedor para a acessibilidade. A intervenção do profissional de acessibilidade e os recursos adaptados, como o braille, ficam como recursos opcionais, a avaliar durante a execução do projecto. Mapa, memória, candidatura e resposta ao Museu actualizados; o total não muda. · responsável
