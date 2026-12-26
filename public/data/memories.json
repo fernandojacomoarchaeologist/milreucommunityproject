@@ -348,8 +348,7 @@
       ],
       "relations": [
         "MM202605",
-        "MM202608",
-        "MM202609"
+        "MM202608"
       ],
       "channels": {
         "portal": {
@@ -922,8 +921,7 @@
       ],
       "relations": [
         "MM202602",
-        "MM202608",
-        "MM202609"
+        "MM202608"
       ],
       "channels": {
         "portal": {
@@ -1498,8 +1496,7 @@
       ],
       "relations": [
         "MM202602",
-        "MM202605",
-        "MM202609"
+        "MM202605"
       ],
       "channels": {
         "portal": {
@@ -1556,37 +1553,37 @@
       },
       "localisationStatus": {
         "pt-PT": "source",
-        "en": "draft",
+        "en": "missing",
         "es": "missing",
         "fr": "missing"
       },
       "title": {
-        "pt-PT": "Pessoas em frente ao edifício de cultos",
-        "en": "People in front of the cult building",
+        "pt-PT": "Possíveis estudiosos numa praia no Algarve",
+        "en": null,
         "es": null,
         "fr": null
       },
       "description": {
         "short": {
-          "pt-PT": "Fotografia de pessoas em frente ao edifício de cultos de Milreu, em ano desconhecido.",
+          "pt-PT": "Fotografia de pessoas, possivelmente estudiosos, numa praia no Algarve.",
           "en": null,
           "es": null,
           "fr": null
         },
         "objective": {
-          "pt-PT": "Registo de pessoas em frente ao edifício de cultos das Ruínas Romanas de Milreu. O ano da fotografia é desconhecido. A descrição foi divulgada na página ALDEIA DE ESTOI — CULTURA E PATRIMÓNIO, gerida por Luís Barriga.",
+          "pt-PT": "Fotografia de pessoas, possivelmente estudiosos, numa praia no Algarve. Uma revisão posterior, enriquecida por novos contributos comunitários, permitiu reconhecer que o cenário fotografado corresponde a uma praia, e não às Ruínas Romanas de Milreu. A localização exata, a data, a autoria e a identidade das pessoas retratadas permanecem desconhecidas. A eventual ligação dos participantes à história das investigações arqueológicas de Milreu continua por verificar.",
           "en": null,
           "es": null,
           "fr": null
         },
         "community": {
-          "pt-PT": null,
+          "pt-PT": "A fotografia foi identificada inicialmente como «Pessoas em frente ao edifício de cultos», a partir de uma publicação na página ALDEIA DE ESTOI — CULTURA E PATRIMÓNIO, gerida por Luís Barriga, e foi integrada com essa identificação na exposição Entre Ruínas e Memórias. Essa identificação fica preservada no registo como parte da história desta fotografia, distinta da descrição que as evidências atuais sustentam. A investigação sobre a fotografia continua aberta.",
           "en": null,
           "es": null,
           "fr": null
         },
         "historicalContext": {
-          "pt-PT": "A imagem integra o conjunto de registos comunitários em torno do edifício de cultos de Milreu.",
+          "pt-PT": null,
           "en": null,
           "es": null,
           "fr": null
@@ -1619,27 +1616,26 @@
           "fr": null
         },
         "tags": [
-          "Milreu",
-          "edifício de cultos",
-          "Estoi",
+          "praia",
+          "Algarve",
           "memória comunitária"
         ]
       },
       "places": [
         {
           "publicLabel": {
-            "pt-PT": "Ruínas Romanas de Milreu, Estoi, Faro",
+            "pt-PT": "Praia no Algarve (local exato desconhecido)",
             "en": null,
             "es": null,
             "fr": null
           },
           "specificLabel": {
-            "pt-PT": "Edifício de cultos de Milreu",
+            "pt-PT": null,
             "en": null,
             "es": null,
             "fr": null
           },
-          "precision": "area",
+          "precision": "unknown",
           "sensitivity": "public"
         }
       ],
@@ -1688,16 +1684,12 @@
           "access": "public-metadata"
         }
       ],
-      "relations": [
-        "MM202602",
-        "MM202605",
-        "MM202608"
-      ],
+      "relations": [],
       "channels": {
         "portal": {
           "enabled": true,
           "summary": {
-            "pt-PT": "Fotografia de pessoas em frente ao edifício de cultos de Milreu, em ano desconhecido.",
+            "pt-PT": "Fotografia de pessoas, possivelmente estudiosos, numa praia no Algarve.",
             "en": null,
             "es": null,
             "fr": null
@@ -1706,7 +1698,7 @@
         "museum": {
           "enabled": true,
           "introduction": {
-            "pt-PT": "Fotografia de pessoas em frente ao edifício de cultos de Milreu, em ano desconhecido.",
+            "pt-PT": "Fotografia de pessoas, possivelmente estudiosos, numa praia no Algarve.",
             "en": null,
             "es": null,
             "fr": null
@@ -1716,7 +1708,7 @@
         "totem": {
           "enabled": false,
           "shortText": {
-            "pt-PT": "Fotografia de pessoas em frente ao edifício de cultos de Milreu, em ano desconhecido.",
+            "pt-PT": "Fotografia de pessoas, possivelmente estudiosos, numa praia no Algarve.",
             "en": null,
             "es": null,
             "fr": null
@@ -4943,7 +4935,6 @@
         "MM202602",
         "MM202605",
         "MM202608",
-        "MM202609",
         "MM202613",
         "MM202614"
       ],

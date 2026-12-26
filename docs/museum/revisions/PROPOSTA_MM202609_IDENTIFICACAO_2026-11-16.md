@@ -82,3 +82,7 @@ Não muda: `media`, `rights`, `sources` (salvo nova fonte da secção 2), `publi
 1. Aplicar os campos em `public/data/memories.json` e regenerar os exports (`npm run channels:export`, índice, JSON-LD) com os validadores.
 2. Registar a revisão em `docs/website/decisions/` (antes/depois, decisor, data, motivo).
 3. Publicação no site: commit, PR e deploy só com aprovação (HUMAN GATE).
+
+## 6. Aplicação (2026-12-26)
+
+Aplicada por decisão do responsável, com o título «Possíveis estudiosos numa praia no Algarve» e a redacção da secção 3. Detalhe antes/depois em `docs/website/decisions/2026-12-26_MM202609_PRAIA_ALGARVE.md`.
