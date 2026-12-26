@@ -966,8 +966,8 @@
       },
       "canonicalData": {
         "title": {
-          "pt-PT": "Pessoas em frente ao edifício de cultos",
-          "en": "People in front of the cult building",
+          "pt-PT": "Possíveis estudiosos numa praia no Algarve",
+          "en": null,
           "es": null,
           "fr": null
         },
@@ -980,9 +980,8 @@
         "datePrecision": "unknown",
         "primaryType": "memória comunitária",
         "tags": [
-          "Milreu",
-          "edifício de cultos",
-          "Estoi",
+          "praia",
+          "Algarve",
           "memória comunitária"
         ],
         "credit": {
@@ -1020,7 +1019,7 @@
         "enabled": true,
         "route": "/museu/memorias/MM202609",
         "summary": {
-          "pt-PT": "Fotografia de pessoas em frente ao edifício de cultos de Milreu, em ano desconhecido.",
+          "pt-PT": "Fotografia de pessoas, possivelmente estudiosos, numa praia no Algarve.",
           "en": null,
           "es": null,
           "fr": null
@@ -1031,7 +1030,7 @@
         "route": "/museu/memorias/MM202609",
         "immersiveRoute": "/museu/imersivo/MM202609",
         "introduction": {
-          "pt-PT": "Fotografia de pessoas em frente ao edifício de cultos de Milreu, em ano desconhecido.",
+          "pt-PT": "Fotografia de pessoas, possivelmente estudiosos, numa praia no Algarve.",
           "en": null,
           "es": null,
           "fr": null
@@ -1042,7 +1041,7 @@
         "eligibility": "candidate",
         "selectionStatus": "not-selected",
         "shortText": {
-          "pt-PT": "Fotografia de pessoas em frente ao edifício de cultos de Milreu, em ano desconhecido.",
+          "pt-PT": "Fotografia de pessoas, possivelmente estudiosos, numa praia no Algarve.",
           "en": null,
           "es": null,
           "fr": null
@@ -1062,7 +1061,7 @@
           "fr": null
         },
         "technicalPreviewText": {
-          "pt-PT": "Fotografia de pessoas em frente ao edifício de cultos de Milreu, em ano desconhecido.",
+          "pt-PT": "Fotografia de pessoas, possivelmente estudiosos, numa praia no Algarve.",
           "en": null,
           "es": null,
           "fr": null

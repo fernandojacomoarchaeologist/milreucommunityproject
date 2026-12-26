@@ -231,14 +231,13 @@
       "@type": "Photograph",
       "@id": "urn:milreu:memory:MM202609",
       "identifier": "MM202609",
-      "name": "Pessoas em frente ao edifício de cultos",
-      "abstract": "Fotografia de pessoas em frente ao edifício de cultos de Milreu, em ano desconhecido.",
+      "name": "Possíveis estudiosos numa praia no Algarve",
+      "abstract": "Fotografia de pessoas, possivelmente estudiosos, numa praia no Algarve.",
       "dateCreated": null,
       "temporalCoverage": "Ano desconhecido",
       "about": [
-        "Milreu",
-        "edifício de cultos",
-        "Estoi",
+        "praia",
+        "Algarve",
         "memória comunitária"
       ],
       "image": {
@@ -246,7 +245,7 @@
         "@id": "urn:milreu:image:MM202609",
         "contentUrl": "public/media/museum/generated/MM202609/detail.webp",
         "thumbnailUrl": "public/media/museum/generated/MM202609/thumbnail.webp",
-        "caption": "Registo de pessoas em frente ao edifício de cultos das Ruínas Romanas de Milreu. O ano da fotografia é desconhecido. A descrição foi divulgada na página ALDEIA DE ESTOI — CULTURA E PATRIMÓNIO, gerida por Luís Barriga.",
+        "caption": "Fotografia de pessoas, possivelmente estudiosos, numa praia no Algarve. Uma revisão posterior, enriquecida por novos contributos comunitários, permitiu reconhecer que o cenário fotografado corresponde a uma praia, e não às Ruínas Romanas de Milreu. A localização exata, a data, a autoria e a identidade das pessoas retratadas permanecem desconhecidas. A eventual ligação dos participantes à história das investigações arqueológicas de Milreu continua por verificar.",
         "creditText": "Página ALDEIA DE ESTOI — CULTURA E PATRIMÓNIO, gerida por Luís Barriga.",
         "copyrightNotice": "Consultar os direitos e créditos do registo."
       },
